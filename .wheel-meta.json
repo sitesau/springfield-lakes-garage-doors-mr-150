@@ -1,0 +1,18 @@
+{
+  "wheel_id": 131,
+  "structure": "umbrella",
+  "slug": "springfield-lakes-garage-doors-mr-150",
+  "project": "trades-slgdm-150",
+  "parent_t1_ref": "springfield-lakes-garage-doors-mr",
+  "node_role": "buffer",
+  "money_target": "springfieldlakesgaragedoors.com.au",
+  "primary_kw": "trades",
+  "intended_url": "http://trades-slgdm-150.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "links": [
+    {
+      "target_url": "https://pressranger.com/media-rooms/springfield-lakes-garage-doors",
+      "anchor": "trades",
+      "rel": "follow"
+    }
+  ]
+}
